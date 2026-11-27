@@ -1,0 +1,14 @@
+{
+  "source": "OpenBible.info cross-references, drawing primarily on the Treasury of Scripture Knowledge",
+  "source_url": "https://www.openbible.info/labs/cross-references/",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Reference codes converted to CrownMind book slugs; cross-chapter ranges split; duplicate targets merged; unavailable numbered references omitted. No Bible text imported from this source.",
+  "numbering": "KJV conventional reference numbering; numbering is not remapped for editions such as Douay–Rheims.",
+  "source_rows": 344799,
+  "accepted_source_rows": 344780,
+  "omitted_source_rows": 19,
+  "indexed_passages": 345446,
+  "archive_sha256": "d31c71a7b124227769a0bc8a24f048f53b327294e47033e64b5d2ae4aaf12b87",
+  "source_header": "From Verse\tTo Verse\tVotes\t#www.openbible.info CC-BY 2026-11-09"
+}
